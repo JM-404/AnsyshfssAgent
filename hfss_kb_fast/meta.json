@@ -1,0 +1,7 @@
+{
+  "created_at": 1755421158,
+  "embed_mode": "local",
+  "embed_local": "BAAI/bge-small-zh-v1.5",
+  "num_chunks": 5869,
+  "dim": 512
+}

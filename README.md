@@ -47,7 +47,7 @@ source .venv/bin/activate
 python -m pip install --upgrade pip
 
 # 2) 安装最小依赖
-pip install fastembed numpy openai==1.* tqdm
+pip install fastembed numpy openai tqdm
 
 # 3) 构建向量库（把 api_info.txt 切块→向量化→保存到 ./hfss_kb_fast）
 python hfss_kb_fast.py ingest --input api_info.txt --store ./hfss_kb_fast
